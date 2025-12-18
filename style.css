@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #111;
+}
+
+/* Clock body */
+.clock {
+    width: 300px;
+    height: 300px;
+    border: 10px solid white;
+    border-radius: 50%;
+    position: relative;
+}
+
+/* Center dot */
+.center {
+    width: 12px;
+    height: 12px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+/* Common hand style */
+.hand {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform-origin: left;
+    transform: rotate(90deg);
+}
+
+/* Hour hand */
+.hour {
+    width: 80px;
+    height: 6px;
+    background: white;
+    animation: hourRotate 43200s linear infinite;
+}
+
+/* Minute hand */
+.minute {
+    width: 110px;
+    height: 4px;
+    background: white;
+    animation: minuteRotate 3600s linear infinite;
+}
+
+/* Second hand */
+.second {
+    width: 130px;
+    height: 2px;
+    background: red;
+    animation: secondRotate 60s linear infinite;
+}
+
+/* Animations */
+@keyframes secondRotate {
+    from {
+        transform: rotate(90deg);
+    }
+    to {
+        transform: rotate(450deg);
+    }
+}
+
+@keyframes minuteRotate {
+    from {
+        transform: rotate(90deg);
+    }
+    to {
+        transform: rotate(450deg);
+    }
+}
+
+@keyframes hourRotate {
+    from {
+        transform: rotate(90deg);
+    }
+    to {
+        transform: rotate(450deg);
+    }
+}
